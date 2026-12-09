@@ -1,0 +1,17 @@
+{
+  "vyron_chat": {
+    "version": "1.0.5",
+    "changelog": "Prueba de aviso en consola y mejoras de rendimiento en NUI",
+    "download": "https://vyronstore.es"
+  },
+  "vyron_notify": {
+    "version": "1.0.0",
+    "changelog": "Lanzamiento inicial",
+    "download": "https://github.com"
+  },
+  "vyron_delivery": {
+    "version": "1.0.0",
+    "changelog": "Lanzamiento inicial",
+    "download": "https://cfx.re"
+  }
+}
