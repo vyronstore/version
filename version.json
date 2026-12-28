@@ -19,11 +19,6 @@
     "changelog": "Lanzamiento inicial",
     "download": "https://github.com/vyronstore/Vyron_lib"
   },
-  "vyron_delivery": {
-    "version": "1.0.0",
-    "changelog": "Lanzamiento inicial",
-    "download": "https://cfx.re"
-  },
   "vyron_banking": {
     "version": "1.1.1",
     "changelog": "Initial release - Unified Banking, Cards, Statements & 4 Financial Markets",
