@@ -18,5 +18,10 @@
     "version": "1.1.1",
     "changelog": "Initial release - Unified Banking, Cards, Statements & 4 Financial Markets",
     "download": "https://vyronstore.es"
+  },
+    "vyron_LoadingScreen": {
+    "version": "1.1.1",
+    "changelog": "LoadingScreen || FIVEM",
+    "download": "https://vyronstore.es"
   }
 }
