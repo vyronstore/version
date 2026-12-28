@@ -4,10 +4,20 @@
     "changelog": "Prueba de aviso en consola y mejoras de rendimiento en NUI",
     "download": "https://vyronstore.es"
   },
-  "vyron_notify": {
+   "vyron-core": {
     "version": "1.0.0",
     "changelog": "Lanzamiento inicial",
-    "download": "https://github.com"
+    "download": "https://github.com/vyronstore/Vyron-core"
+  },
+  "vyron_sql": {
+    "version": "1.0.0",
+    "changelog": "Lanzamiento inicial",
+    "download": "https://github.com/vyronstore/Vyron_sql"
+  },
+    "vyron_lib": {
+    "version": "1.0.0",
+    "changelog": "Lanzamiento inicial",
+    "download": "https://github.com/vyronstore/Vyron_lib"
   },
   "vyron_delivery": {
     "version": "1.0.0",
